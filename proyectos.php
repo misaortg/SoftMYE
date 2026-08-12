@@ -27,7 +27,7 @@ require_once __DIR__ . '/includes/header.php';
   <div class="container">
     <span class="eyebrow">Casos de estudio</span>
     <h1>Proyectos que hemos llevado de la idea a producción.</h1>
-    <p>Una muestra representativa de nuestro trabajo con personas, pymes e instituciones. <em>Nota: los proyectos de este catálogo son ficticios y se presentan con fines demostrativos.</em></p>
+    <p>Una muestra representativa de nuestro trabajo con personas, pymes e instituciones.</p>
   </div>
 </section>
 
@@ -43,7 +43,23 @@ require_once __DIR__ . '/includes/header.php';
     <div class="grid grid--3" id="projectGrid">
       <?php foreach ($proyectos as $p): ?>
         <div class="card project-card reveal" data-category="<?= htmlspecialchars($p['categoria']) ?>">
-          <div class="project-thumb"><?= htmlspecialchars($p['nombre']) ?></div>
+     <div class="project-thumb">
+    <?php if (!empty($p['imagen'])): ?>
+
+        <img
+            src="<?= htmlspecialchars($p['imagen']) ?>"
+            alt="<?= htmlspecialchars($p['nombre']) ?>"
+            loading="lazy"
+        >
+
+    <?php else: ?>
+
+        <div class="project-thumb-placeholder">
+            <?= htmlspecialchars($p['nombre']) ?>
+        </div>
+
+    <?php endif; ?>
+</div>
           <span class="tag"><?= htmlspecialchars($p['categoria']) ?> · <?= htmlspecialchars($p['anio']) ?></span>
           <h3 style="font-size:18px;"><?= htmlspecialchars($p['nombre']) ?></h3>
           <p><?= htmlspecialchars($p['resumen']) ?></p>

@@ -22,7 +22,7 @@ require_once __DIR__ . '/includes/layout_header.php';
     <?php if ($editando): ?><a href="proyectos.php" class="btn btn--ghost btn--sm">Cancelar edición</a><?php endif; ?>
   </div>
 
-  <form method="POST" action="proyecto_guardar.php" class="crud-form">
+  <form method="POST" action="proyecto_guardar.php" class="crud-form" enctype="multipart/form-data">
     <input type="hidden" name="id" value="<?= $editando['id'] ?? '' ?>">
     <div class="field">
       <label>Nombre del proyecto <span class="required">*</span></label>
@@ -47,6 +47,33 @@ require_once __DIR__ . '/includes/layout_header.php';
       <input type="text" name="stack" value="<?= htmlspecialchars($editando['stack'] ?? '') ?>" placeholder="Ej. PHP, MySQL, JavaScript">
       <span class="hint">Sepáralas con comas.</span>
     </div>
+    <div class="field">
+  <label>Imagen del proyecto</label>
+
+  <?php if (!empty($editando['imagen'])): ?>
+    <div style="margin-bottom:12px;">
+      <img 
+        src="../<?= htmlspecialchars($editando['imagen']) ?>" 
+        alt="<?= htmlspecialchars($editando['nombre']) ?>"
+        style="width:220px;height:130px;object-fit:cover;border-radius:10px;border:1px solid #ddd;"
+      >
+    </div>
+
+    <span class="hint" style="display:block;margin-bottom:8px;">
+      Imagen actual. Selecciona otra solamente si deseas reemplazarla.
+    </span>
+  <?php endif; ?>
+
+  <input 
+    type="file" 
+    name="imagen"
+    accept="image/jpeg,image/png,image/webp"
+  >
+
+  <span class="hint">
+    Formatos permitidos: JPG, PNG o WEBP. Tamaño máximo: 5 MB.
+  </span>
+</div>
     <div class="form-row">
       <div class="field">
         <label>Orden</label>
@@ -73,7 +100,17 @@ require_once __DIR__ . '/includes/layout_header.php';
   <?php else: ?>
     <div class="table-wrap">
       <table class="data-table">
-        <thead><tr><th>Orden</th><th>Proyecto</th><th>Categoría</th><th>Año</th><th>Estado</th><th>Acciones</th></tr></thead>
+        <thead>
+  <tr>
+    <th>Orden</th>
+    <th>Imagen</th>
+    <th>Proyecto</th>
+    <th>Categoría</th>
+    <th>Año</th>
+    <th>Estado</th>
+    <th>Acciones</th>
+  </tr>
+</thead>
         <tbody>
           <?php foreach ($proyectos as $p): ?>
             <tr>

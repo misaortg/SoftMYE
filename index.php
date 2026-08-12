@@ -32,15 +32,17 @@ require_once __DIR__ . '/includes/header.php';
     </div>
     <div class="value-row">
       <div class="v-label">Misión</div>
-      <div class="v-text"><p>Desarrollamos páginas web, aplicaciones móviles y sistemas a la medida que impulsan el crecimiento digital de personas, pymes e instituciones, combinando metodologías ágiles, calidad técnica y un acompañamiento cercano en cada etapa del proyecto.</p></div>
+      <div class="v-text"><p>Desarrollamos páginas web, aplicaciones móviles y sistemas a la medida que impulsan la transformación digital de personas, pymes e instituciones, combinando innovación, calidad técnica y seguridad, mientras brindamos acompañamiento cercano y personalizado durante cada etapa para garantizar soluciones eficientes, funcionales y adaptadas.</p></div>
     </div>
     <div class="value-row">
       <div class="v-label">Visión</div>
-      <div class="v-text"><p>Ser la empresa de desarrollo de software de referencia en la región, reconocida por transformar digitalmente a personas, pymes e instituciones mediante soluciones a la medida y productos propios.</p></div>
+      <div class="v-text"><p>Ser la empresa de desarrollo de software de referencia en la región, reconocida por impulsar la transformación digital de personas, pymes e instituciones mediante soluciones innovadoras a la medida y productos tecnológicos propios, respaldados por un equipo altamente capacitado, en constante crecimiento y comprometido con la excelencia y la confianza de nuestros clientes.
+</p></div>
     </div>
     <div class="value-row">
       <div class="v-label">Filosofía</div>
-      <div class="v-text"><p>En Soft MYE creamos tecnología a medida que resuelve problemas reales. Mediante agilidad, cercanía y honestidad, transformamos ideas en valor real para cada cliente.</p></div>
+      <div class="v-text"><p> En Soft MYE creamos tecnologías a medida que resuelven problemas reales. Mediante agilidad, cercanía y honestidad, diseñamos soluciones funcionales y humanas que transforman ideas en valor real para cada cliente. 
+</p></div>
     </div>
   </div>
 </section>

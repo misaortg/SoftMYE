@@ -1,10 +1,6 @@
 -- =========================================================
 -- Soft MYE — Base de datos
--- Importar este archivo desde phpMyAdmin (Laragon):
---   1. Abre phpMyAdmin (icono de Laragon → Database → phpMyAdmin)
---   2. Pestaña "Importar" → selecciona este archivo → "Continuar"
---   El script crea la base de datos, las tablas y datos de ejemplo.
--- =========================================================
+
 
 CREATE DATABASE IF NOT EXISTS softmye_db
   CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
